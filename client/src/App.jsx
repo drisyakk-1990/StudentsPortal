@@ -11,6 +11,7 @@ const PrivateRoute = ({ children, role }) => {
   return children;
 };
 
+
 function App() {
   return (
     <Router>
